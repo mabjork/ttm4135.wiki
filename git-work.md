@@ -22,6 +22,10 @@ $git add .
 
 $git commit -m "done task #666"
 
+$git pull https://github.com/mabjork/ttm4135.git
+
+$git push
+
 $cd /home/gr31/apache/htdocs/site
 
 $git pull
