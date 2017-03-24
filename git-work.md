@@ -16,13 +16,13 @@ change to yours 2 paths to your directory (pavelpo to mabjork, for example)
 
 restart apache
 
-make changes in your branch (cd /home/gr31/apache/htdocs/personalbranches/pavelpo)
+make changes in your branch (cd /home/gr31/apache/htdocs/personalbranches/pavelpo/ttm4135)
 
 $git add .
 
 $git commit -m "done task #666"
 
-$git pull https://github.com/mabjork/ttm4135.git
+$git pull
 
 $git push
 
